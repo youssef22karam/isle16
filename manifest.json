@@ -1,0 +1,11 @@
+{
+  "format": "openssl-aes-256-cbc-pbkdf2-600000-base64-split",
+  "source": "species-gear work tree (tar.gz, excl node_modules/dist/package-lock.json/.debug)",
+  "parts": 149,
+  "part_bytes_max": 28500,
+  "encrypted_bytes": 3181248,
+  "encrypted_sha256": "82a56a14a2267c014d38ff966c96bee4deb3e1bc8d88ef06ea0f9c81a64074cd",
+  "archive_bytes": 3181225,
+  "archive_sha256": "5c75cd75831653e01dc09cce40d77640a2b05f66f982db25d1430c9255384682",
+  "decrypt": "cat part*.txt | base64 -d > project.tar.gz.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.tar.gz.enc -out project.tar.gz -pass pass:[PASSWORD] && tar -xzf project.tar.gz"
+}
